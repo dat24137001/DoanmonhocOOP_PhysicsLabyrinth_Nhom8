@@ -60,7 +60,7 @@ ctest --test-dir build --output-on-failure
 | LabyrinthTests | Sinh 1.000 mê cung, kiểm tra tường, đường đi, ngân hàng câu hỏi và trợ giúp |
 | ProtocolTests | Đi lại ô cũ sau câu đúng hoặc sai, dịch chuyển, cứu hộ, bẫy, sổ tay và điểm |
 | WorkshopTests | Creator, Physics Lab, Boss, Replay cũ, đua Ghost, đọc tệp lỗi và lưu kết quả khi đóng cửa sổ ngay sau lúc phá cửa E |
-| DisplayTests | Tính tỉ lệ ở 8 kích thước màn hình và kiểm tra 32 vị trí nhấp tại ô E |
+| DisplayTests | Tính tỉ lệ ở 8 kích thước màn hình và kiểm tra 32 vị trí nhấp tại ô E, 128 lượt bấm chữ GO và mũi tên, kèm các điểm ngoài vùng bấm |
 
 Để kiểm tra phần luyện tập Godot, mở terminal tại thư mục có `project.godot`. Nếu lệnh `godot` chưa có trong PATH, thay bằng đường dẫn đầy đủ đến tệp chạy Godot 4 trong dấu nháy kép. Đợi bước nhập tài nguyên kết thúc rồi chạy lệnh thứ hai.
 
@@ -84,3 +84,7 @@ Kết quả mong đợi là `Godot Practice: 65 questions, 0 errors`. Khi sửa 
 ## Dữ liệu cá nhân
 
 Bản phát hành dùng thư mục `Game` để lưu `physics_labyrinth_save.txt`, `physics_notebook.tsv`, `last_run.plr` và `challenge_1.plm` đến `challenge_3.plm`. Sao lưu dữ liệu trước khi chuyển từ bản cũ. Kiểm tra cả thư mục có `project.godot` và `Game/build` vì vị trí cũ phụ thuộc nơi khởi chạy. Chỉ chép bộ dữ liệu muốn giữ vào `Game` khi đã đóng game. Nếu muốn đưa một màn tự tạo lên GitHub, hãy sao chép riêng tệp đó sang thư mục ví dụ với tên khác mẫu `challenge_*.plm`.
+
+## Kiểm tra lại 12 ca trong Phụ lục D
+
+Xem [kết quả, cách chạy và các tọa độ bấm GO trước và sau khi sửa](Game/tests/kiem_tra_12/KET_QUA.md).
