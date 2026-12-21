@@ -1,0 +1,65 @@
+MECHANICS	A 4 kg block experiences a net force of 20 N. Its acceleration?	2 m/s^2	5 m/s^2	16 m/s^2	80 m/s^2	1	a = F / m	20 / 4 = 5 m/s^2.
+MOTION	A car travels 100 m in 5 s at constant speed. Find its speed.	5 m/s	10 m/s	20 m/s	50 m/s	2	v = s / t	100 / 5 = 20 m/s.
+MECHANICS	The SI unit of force is...	Joule	Watt	Newton	Pascal	2	F = m a	Force is measured in newtons (N).
+MOTION	What does the slope of a position-time graph represent?	Velocity	Force	Energy	Mass	0	v = dx / dt	The slope gives velocity.
+NEWTON'S LAWS	An object at rest stays at rest if the net force is...	100 N	Zero	Increasing	Negative only	1	Sum F = 0	Newton's first law describes inertia.
+GRAVITY	A 2 kg mass weighs approximately how much on Earth (g=10)?	2 N	5 N	20 N	100 N	2	W = m g	W = 2 x 10 = 20 N.
+MECHANICS	Which is a vector quantity?	Mass	Temperature	Time	Velocity	3	Vector = size + direction	Velocity has magnitude and direction.
+MOTION	A ball is thrown straight up. At its highest point, its velocity is...	Zero	9.8 m/s upward	Constant downward	Infinite	0	v = v0 + at	Instantaneous vertical velocity is zero at the top.
+FORCES	What force opposes sliding motion between two surfaces?	Gravity	Friction	Magnetic force	Tension only	1	F_f = mu N	Kinetic friction acts opposite relative sliding.
+MECHANICS	A 3 kg object accelerates at 2 m/s^2. Find net force.	1.5 N	5 N	6 N	9 N	2	F = m a	3 x 2 = 6 N.
+ENERGY	Energy of motion is called...	Potential energy	Kinetic energy	Thermal capacity	Pressure	1	K = 1/2 m v^2	Kinetic energy depends on motion.
+ENERGY	The SI unit of energy is...	Newton	Volt	Joule	Ampere	2	W = F s	Energy is measured in joules (J).
+WORK	A constant 10 N force moves a box 3 m in its direction. Work?	3 J	13 J	30 J	300 J	2	W = F s	10 x 3 = 30 J.
+WAVES	Which travels fastest in a vacuum?	Sound	Light	Water wave	Ocean wave	1	c ~ 3 x 10^8 m/s	Electromagnetic light travels in vacuum; sound cannot.
+OSCILLATIONS	The period of a 2 Hz oscillation is...	0.5 s	2 s	4 s	20 s	0	T = 1 / f	T=1/2=0.5 s.
+ELECTRICITY	What is electric current measured in?	Volts	Ohms	Amperes	Watts	2	I = Q / t	The ampere (A) is the SI unit of current.
+ELECTRICITY	Which material is usually a good electrical conductor?	Rubber	Dry wood	Glass	Copper	3	I = V / R	Copper conducts electric current well.
+OPTICS	Light reflects from a flat mirror with angle of reflection...	Equal to incidence	Always 90 deg	Always zero	Twice incidence	0	angle_i = angle_r	Both angles are measured from the normal.
+FORCES	If two equal forces act in opposite directions, the resultant is...	Twice either force	Zero	Always upward	Undefined	1	F_net = F1 + F2	Equal and opposite vectors cancel.
+MOMENTUM	A 5 kg object moves at 2 m/s. Its momentum is...	2.5 kg m/s	7 kg m/s	10 kg m/s	20 kg m/s	2	p = m v	5 x 2 = 10 kg m/s.
+ELECTRICITY	A 10 ohm resistor has 2 A current. Find voltage.	5 V	12 V	20 V	40 V	2	V = I R	2 x 10 = 20 V.
+CIRCUITS	Two resistors 3 and 5 ohms in series have total resistance...	1.875 ohm	2 ohms	8 ohms	15 ohms	2	R_total = R1 + R2	3 + 5 = 8 ohms in series.
+CIRCUITS	Two equal 6 ohm resistors connected in parallel give...	3 ohms	6 ohms	12 ohms	36 ohms	0	1/R = 1/R1 + 1/R2	Two equal R in parallel have R/2 = 3 ohms.
+POWER	A 12 V source drives 3 A. Electrical power is...	4 W	9 W	15 W	36 W	3	P = V I	12 x 3 = 36 W.
+ENERGY	A 2 kg body moving at 3 m/s has kinetic energy...	3 J	6 J	9 J	18 J	2	K = 1/2 m v^2	0.5 x 2 x 3^2 = 9 J.
+ENERGY	A 2 kg mass lifted 5 m gains potential energy (g=10)...	10 J	20 J	50 J	100 J	3	U = m g h	2 x 10 x 5 = 100 J.
+ENERGY	A machine uses 50 J input and gives 40 J useful output. Efficiency?	20%	40%	80%	125%	2	eta = useful / input	40 / 50 = 0.8 = 80%.
+PROJECTILES	The acceleration of a projectile without air drag is...	Upward	Always downward	Always along velocity	Zero	1	a_y = -g (up positive)	Gravity accelerates it downward throughout flight.
+MOTION	A train increases velocity from 0 to 20 m/s in 4 s. Acceleration?	4 m/s^2	5 m/s^2	8 m/s^2	80 m/s^2	1	a = (v - u)/t	20/4=5 m/s^2.
+FORCES	A 5 N friction force acts against 15 N applied force. Net force?	5 N	10 N	15 N	20 N	1	F_net = F_applied - F_friction	15-5 = 10 N.
+NEWTON'S LAWS	When the net force doubles at fixed mass, acceleration...	Halves	Doubles	Is unchanged	Becomes zero	1	a = F / m	Acceleration is proportional to net force.
+UNITS	A 200 g mass expressed in kilograms is...	0.002 kg	0.02 kg	0.2 kg	2 kg	2	1000 g = 1 kg	200/1000 = 0.2 kg.
+PRESSURE	A pressure of 100 Pa on area 2 m^2 produces force...	25 N	50 N	100 N	200 N	3	F = p A	100 x 2 = 200 N.
+FLUIDS	In a liquid of constant density, gauge pressure grows as depth...	Increases	Decreases	Is irrelevant	Becomes negative	0	p = rho g h	Hydrostatic gauge pressure grows with depth.
+WAVES	For a wave of speed 20 m/s and frequency 5 Hz, wavelength is...	0.25 m	4 m	25 m	100 m	1	lambda = v / f	20/5=4 m.
+WAVES	What is the SI unit of frequency?	Pascal	Tesla	Hertz	Coulomb	2	f = 1 / T	Frequency is measured in hertz (Hz).
+WAVES	Sound cannot travel through...	Water	Air	Steel	A perfect vacuum	3	Sound needs a medium	Mechanical sound needs matter to propagate.
+OPTICS	A convex lens can form a real image when the object is...	Beyond focal point	At its center only	At the focal plane only	Always inside focal length	0	1/f = 1/u + 1/v	A converging lens can form a real image for u>f.
+ELECTRICITY	Electric charge is measured in...	Watts	Coulombs	Newtons	Joules	1	Q = I t	Coulomb (C) is unit of charge.
+ELECTRICITY	A current of 2 A for 3 s transfers charge of...	1 C	5 C	6 C	9 C	2	Q = I t	2 x 3 = 6 coulombs.
+FORCES	A 3 kg trolley accelerates at 4 m/s^2 while friction is 2 N. Applied force?	10 N	12 N	14 N	18 N	2	F_app - 2 = m a	F_app = 3x4 + 2 = 14 N.
+FORCES	A 10 kg crate rests on level ground with g=10. Normal force?	10 N	50 N	100 N	1000 N	2	N = m g	The ground supports 100 N in equilibrium.
+MOTION	A car at 10 m/s brakes with -2 m/s^2. Time to stop?	2 s	5 s	10 s	20 s	1	v = u + at	0 = 10-2t => t=5 s.
+MOTION	A body starts from rest, accelerates at 2 m/s^2 for 3 s. Distance?	3 m	6 m	9 m	18 m	2	s = ut + 1/2 at^2	0.5 x 2 x 9 = 9 m.
+MOMENTUM	A 4 kg body at 5 m/s has momentum of...	1.25 kg m/s	9 kg m/s	20 kg m/s	100 kg m/s	2	p = m v	4 x 5 = 20 kg m/s.
+MOMENTUM	Two carts stick after collision. Which conserved quantity applies absent external force?	Total momentum	Total kinetic energy always	Temperature	Speed of each	0	p_before = p_after	Momentum is conserved in an isolated collision.
+MOMENTUM	A 20 N force acts for 0.5 s. Impulse magnitude?	0.025 Ns	5 Ns	10 Ns	40 Ns	2	J = F Delta t	20 x 0.5 = 10 Ns.
+FRICTION	A 10 kg box slides on level ground. With mu_k=0.2 and g=10, find friction.	2 N	10 N	20 N	50 N	2	f_k = mu_k N	0.2 x (10x10) = 20 N.
+ENERGY	A stone falls 5 m from rest with g=10 (ignore drag). Impact speed?	5 m/s	10 m/s	20 m/s	50 m/s	1	v^2 = 2gh	sqrt(2x10x5) = 10 m/s.
+CIRCUITS	Two resistors 4 ohm and 12 ohm in parallel give...	3 ohm	4 ohm	8 ohm	16 ohm	0	R = R1 R2 / (R1+R2)	48/16=3 ohms.
+ELECTRICITY	A heater of power 100 W runs for 30 seconds. Energy used?	300 J	3000 J	30 kJ	3 J	1	E = P t	100 x 30 = 3000 J.
+WAVES	If a wave's speed is constant and frequency doubles, wavelength...	Doubles	Stays the same	Halves	Becomes zero	2	v = f lambda	Wavelength halves when frequency doubles.
+POWER	A 60 W bulb runs for 10 s. Electrical energy consumed?	6 J	60 J	600 J	6000 J	2	E = P t	60 x 10 = 600 J.
+ENERGY	A machine produces 300 J useful work from 500 J input. Efficiency?	30%	50%	60%	80%	2	eta = 300 / 500	Efficiency = 60%.
+GRAVITY	An object weighs 20 N on Earth (g=10). Mass?	1 kg	2 kg	10 kg	200 kg	1	m = W / g	20/10=2 kg.
+NEWTON'S LAWS	A 2 kg block has 10 N rightward and 6 N leftward forces. Acceleration?	2 m/s^2 right	4 m/s^2 right	8 m/s^2 left	2 m/s^2 left	0	a = (10-6)/2	Net force 4 N right, acceleration 2 m/s^2 right.
+MOTION	An object has initial speed 4 m/s, accelerates 3 m/s^2 for 2 s. Final speed?	6 m/s	8 m/s	10 m/s	14 m/s	2	v = u + at	4 + 3x2 = 10 m/s.
+ENERGY	A 5 kg box moves at 4 m/s. Its kinetic energy is...	10 J	20 J	40 J	80 J	2	K = 1/2 m v^2	0.5 x 5 x 16 = 40 J.
+CIRCUITS	A resistor has 24 V across it and carries 3 A. Resistance?	6 ohm	8 ohm	12 ohm	72 ohm	1	R = V / I	24 / 3 = 8 ohms.
+ELECTRICITY	A current of 0.5 A flows for 20 s. Charge passing is...	0.025 C	5 C	10 C	40 C	2	Q = I t	0.5 x 20 = 10 C.
+WORK	A 50 N force acts over 4 m at 60 degrees to displacement. Work?	50 J	100 J	150 J	200 J	1	W = F s cos(theta)	50 x 4 x cos60 = 100 J.
+OSCILLATIONS	An ideal pendulum makes 8 oscillations in 16 s. Frequency?	0.25 Hz	0.5 Hz	2 Hz	8 Hz	1	f = oscillations / time	8/16=0.5 Hz.
+MOMENTUM	A 12 kg body moves at 2 m/s. Its momentum magnitude?	6 kg m/s	12 kg m/s	14 kg m/s	24 kg m/s	3	p = mv	12 x 2 = 24 kg m/s.
+WAVES	When a wave enters a new medium, which quantity stays the same?	Speed	Wavelength	Frequency	Amplitude always	2	f = 1/T	Source frequency remains unchanged across the boundary.
+ENERGY	Which change increases kinetic energy by a factor of four (same mass)?	Halve speed	Double speed	Double mass	Halve mass	1	K proportional to v^2	Doubling speed multiplies K by 4.

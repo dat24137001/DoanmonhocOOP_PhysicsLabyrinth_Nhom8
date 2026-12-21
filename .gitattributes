@@ -1,0 +1,14 @@
+* text=auto
+*.cpp text eol=lf
+*.h text eol=lf
+*.gd text eol=lf
+*.tscn text eol=lf
+*.godot text eol=lf
+*.md text eol=lf
+questions.txt text eol=lf
+*.png binary
+*.pdf binary
+*.dll binary
+*.exe binary
+*.drawio text eol=lf
+Game/docs/licenses/** -text whitespace=-trailing-space

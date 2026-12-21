@@ -1,0 +1,32 @@
+# Godot, CMake va trinh soan thao
+.godot/
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Testing/
+.vs/
+.vscode/
+.idea/
+*.o
+*.obj
+*.pdb
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Tien do rieng cua nguoi choi va ban nhap trong Creator
+physics_labyrinth_save.txt
+physics_labyrinth_save.txt.tmp
+physics_notebook.tsv
+last_run.plr
+last_run.plr.tmp
+challenge_*.plm
+challenge_*.plm.tmp
+
+# Ban Windows kem theo de chay tu Godot
+!/Game/PhysicsLabyrinth.exe
+!/Game/raylib.dll
