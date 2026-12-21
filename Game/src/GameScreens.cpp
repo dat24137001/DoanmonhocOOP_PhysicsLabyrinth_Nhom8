@@ -382,8 +382,8 @@ void Game::DrawPlaying() {
             // Tam o E tren man hinh; dung de kiem tra mui ten thoat.
             int exitCenterX = boardLeft + exitCol * cell + cell / 2;
             int exitCenterY = boardTop + exitRow * cell + cell / 2;
-            if (maze_.ExitDirection() == 1 && mouse.x >= boardLeft + edge &&
-                mouse.x <= boardLeft + edge + 46 && std::abs(mouse.y - exitCenterY) < cell * .46f) {
+            if (maze_.ExitDirection() == 1 &&
+                UI::HitEastExit(mouse, boardLeft + edge, exitCenterY, cell)) {
                 TryMove(0, 1);
             }
             if (maze_.ExitDirection() == 2 && mouse.y >= boardTop + edge &&

@@ -564,7 +564,9 @@ void MazeBoard(const Maze& maze, int playerRow, int playerCol, int robotRow, int
             DrawTriangle({(float)arrowX + 14, (float)exitCenterY}, {(float)arrowX + 4, (float)exitCenterY - 8},
                          {(float)arrowX + 4, (float)exitCenterY + 8}, out);
             if (cell >= 40) {
-                CenterText("GO", arrowX + 3, exitCenterY - 34, 14, out);
+                const Rectangle go = GoLabelBounds(boardLeft + gridSize, exitCenterY);
+                CenterText("GO", int(go.x + go.width / 2), int(go.y + (go.height - GO_FONT_SIZE) / 2),
+                           GO_FONT_SIZE, out);
             }
         }
         else {
