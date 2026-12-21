@@ -60,6 +60,18 @@ func run_tests():
 	check(lab.menu.visible and status.text.contains("65 / 65"), "Thieu tong diem")
 	lab.begin()
 	check(lab.score == 0 and status.text.is_empty(), "Khong dat lai diem")
+	# TC-PR-06: Vao luot moi, thu Enter, Space, bam dap an hai lan va thoat som.
+	for advance in [KEY_ENTER, KEY_SPACE]:
+		var current := int(lab.index)
+		var correct := int(lab.deck[current][6])
+		press_key(KEY_1 + correct)
+		press_key(KEY_1 + (correct + 1) % 4)
+		check(lab.score == current + 1 and lab.answered, "Cham lai dap an o luot moi")
+		press_key(advance)
+		check(lab.index == current + 1 and not lab.answered, "Khong sang cau tiep")
+	press_key(KEY_ESCAPE)
+	check(lab.menu.visible and status.text.is_empty(), "Esc sau luot moi con diem cu")
+	lab.begin()
 	lab.get_node("Quiz/Options/Choice0").pressed.emit()
 	lab.get_node("Quiz/Back").pressed.emit()
 	check(lab.menu.visible and status.text.is_empty(), "Nut Back con diem cu")

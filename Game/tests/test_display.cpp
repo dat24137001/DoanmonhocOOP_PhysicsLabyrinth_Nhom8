@@ -61,6 +61,17 @@ int main() {
             int row = (int)(virtualPoint.y - boardTop) / cell;
             int col = (int)(virtualPoint.x - boardLeft) / cell;
             assert(row == sizes[j] - 1 && col == sizes[j] - 1);
+            // TC-MZ-09: test ca chu GO va mui ten, khong chi tam o E.
+            const int right = boardLeft + edge;
+            const int exitY = boardTop + edge - cell + cell / 2;
+            for (int dy : {-34, -27, -21, 0}) {
+                Vector2 pos = {area.x + (right + 22) * area.width / Cfg::WINDOW_W,
+                               area.y + (exitY + dy) * area.height / Cfg::WINDOW_H};
+                assert(UI::HitEastExit(UI::ToCanvas(pos, area), right, exitY, cell));
+            }
+            assert(!UI::HitEastExit({float(right + 22), float(exitY - 47)}, right, exitY, cell));
+            assert(!UI::HitEastExit({float(right - 1), float(exitY)}, right, exitY, cell));
+            assert(!UI::HitEastExit({float(right + 48), float(exitY)}, right, exitY, cell));
         }
         Vector2 outside = UI::ToCanvas({area.x - 1, area.y + 10}, area);
         assert(outside.x < 0 && outside.y < 0);
@@ -70,6 +81,6 @@ int main() {
     Rectangle empty = UI::FitCanvas(0, 0);
     Vector2 invalid = UI::ToCanvas({1, 1}, empty);
     assert(invalid.x < 0 && invalid.y < 0);
-    std::cout << "Display tests passed: 8 screen sizes, 32 exit-cell clicks, outside/empty canvas." << std::endl;
+    std::cout << "Display tests passed: 8 screen sizes, 32 exit-cell and 128 GO/arrow clicks, outside/empty canvas." << std::endl;
     return 0;
 }
