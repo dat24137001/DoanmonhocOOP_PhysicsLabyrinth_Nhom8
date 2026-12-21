@@ -11,6 +11,17 @@ namespace UI {
 int CellSize(int mazeSize);
 // Tinh hinh chu nhat bao quanh me cung, dung chung cho ve va click.
 Rectangle MazeBounds(int mazeSize);
+// Nhan GO nam cao hon mui ten. Dung chung vi tri khi ve va khi nhan chuot.
+constexpr int GO_FONT_SIZE = 14;
+inline Rectangle GoLabelBounds(int rightEdge, int exitY) {
+    return {float(rightEdge + 4), float(exitY - 37), 36.0f, 20.0f};
+}
+inline bool HitEastExit(Vector2 mouse, int rightEdge, int exitY, int cell) {
+    const float dy = mouse.y - exitY;
+    const bool arrow = mouse.x >= rightEdge && mouse.x <= rightEdge + 46 &&
+                       dy > -cell * .46f && dy < cell * .46f;
+    return arrow || (cell >= 40 && CheckCollisionPointRec(mouse, GoLabelBounds(rightEdge, exitY)));
+}
 // Chon mau neon theo kich thuoc level.
 Color SectorColor(int mazeSize);
 // Tinh vung hien thi de giu ti le 1440x860.
